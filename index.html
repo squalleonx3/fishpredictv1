@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fish Predictor PRO</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+<div class="title">Fish Predictor PRO</div>
+<div class="subtitle">AI Fishing Forecast</div>
+</header>
+
+<section class="toolbar">
+<div class="search-row">
+<input id="locationInput" placeholder="Cari lokasi mancing">
+<button id="searchBtn">Cari</button>
+<button id="gpsBtn">GPS</button>
+</div>
+</section>
+
+<div id="map"></div>
+
+<main class="content">
+
+<section class="card">
+<div class="label">Strike Probability</div>
+<div class="score" id="score">--</div>
+<div id="statusText">Menunggu lokasi</div>
+</section>
+
+<section class="card">
+<div class="card-title">Kondisi Saat Ini</div>
+<div id="weatherNow"></div>
+</section>
+
+<section class="card">
+<div class="card-title">Tips Memancing</div>
+<div id="tips"></div>
+</section>
+
+<section class="card">
+<div class="card-title">Grafik Prediksi 12 Jam</div>
+<canvas id="chart" height="200"></canvas>
+</section>
+
+<section class="card">
+<div class="card-title">Prediksi 12 Jam Kedepan</div>
+<div id="forecast"></div>
+</section>
+
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
